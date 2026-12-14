@@ -1,0 +1,11 @@
+# Dependencies for Arm C (local QLoRA fine-tuning with Unsloth on consumer GPU workstation)
+# Install PyTorch CUDA wheel matching your CUDA runtime first, then:
+unsloth
+trl>=0.12
+peft>=0.13
+transformers>=4.48
+datasets>=3.0
+accelerate>=1.0
+bitsandbytes>=0.45
+gguf
+huggingface_hub>=0.27

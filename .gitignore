@@ -1,0 +1,28 @@
+# Private raw telemetry and unredacted datasets (NEVER commit)
+data/private/
+data/raw/
+data/gold_raw/
+*.pcap
+*.pcapng
+*.log
+
+# Model weights, adapters, and caches
+models/
+checkpoints/
+outputs/
+*.gguf
+*.gguf_file
+*.safetensors
+*.bin
+*.pt
+
+# Python / local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+.DS_Store

@@ -1,0 +1,45 @@
+{
+  "arm": "qwen4_fewshot_nothink",
+  "mode": "fewshot",
+  "model": "qwen4-35b-a3b",
+  "thinking": false,
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "host": "workstation-2x3060",
+  "n_alerts": 80,
+  "fewshot_exemplar_ids": [
+    "ALRT-7429c684fc4e",
+    "ALRT-50b29e4fa33d",
+    "ALRT-40b3119d2288",
+    "ALRT-b3fdf235edcf",
+    "ALRT-618ee888535b",
+    "ALRT-3aa355e7a06c"
+  ],
+  "schema_adherence_rate": 1.0,
+  "schema_valid_count": 80,
+  "latency_median_ms": 1285.5,
+  "latency_p95_ms": 1616.0,
+  "total_infer_s": 103.14,
+  "alerts_per_min": 46.54,
+  "mean_gen_tok_s": 89.02,
+  "mean_prompt_tok_s": 741.03,
+  "telemetry": {
+    "duration_s": 103.2,
+    "peak_vram_total_mb": 20542.0,
+    "peak_vram_per_gpu_mb": [
+      10177.0,
+      10365.0
+    ],
+    "peak_sys_ram_used_mb": 4231.6,
+    "sys_ram_delta_mb": 186.4,
+    "peak_swap_used_mb": 594.0,
+    "peak_proc_rss_mb": 3737.3,
+    "disk_read_mb_total": 160.44,
+    "disk_read_mb_by_dev": {
+      "sda": 0.96,
+      "sdc": 159.48
+    },
+    "samples": 199
+  },
+  "predictions_file": "results/preds_qwen4_fewshot_nothink.jsonl"
+}

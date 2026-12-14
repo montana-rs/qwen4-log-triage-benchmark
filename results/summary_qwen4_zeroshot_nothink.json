@@ -1,0 +1,38 @@
+{
+  "arm": "qwen4_zeroshot_nothink",
+  "mode": "zeroshot",
+  "model": "qwen4-35b-a3b",
+  "thinking": false,
+  "temperature": 0.0,
+  "max_tokens": 2048,
+  "host": "workstation-2x3060",
+  "n_alerts": 80,
+  "fewshot_exemplar_ids": [],
+  "schema_adherence_rate": 1.0,
+  "schema_valid_count": 80,
+  "latency_median_ms": 1752.3,
+  "latency_p95_ms": 2087.6,
+  "total_infer_s": 139.96,
+  "alerts_per_min": 34.3,
+  "mean_gen_tok_s": 80.95,
+  "mean_prompt_tok_s": 722.22,
+  "telemetry": {
+    "duration_s": 140.03,
+    "peak_vram_total_mb": 20512.0,
+    "peak_vram_per_gpu_mb": [
+      10161.0,
+      10351.0
+    ],
+    "peak_sys_ram_used_mb": 4210.7,
+    "sys_ram_delta_mb": 1618.8,
+    "peak_swap_used_mb": 643.5,
+    "peak_proc_rss_mb": 3339.1,
+    "disk_read_mb_total": 689.15,
+    "disk_read_mb_by_dev": {
+      "sda": 43.47,
+      "sdc": 645.68
+    },
+    "samples": 269
+  },
+  "predictions_file": "results/preds_qwen4_zeroshot_nothink.jsonl"
+}

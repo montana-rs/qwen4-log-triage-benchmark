@@ -1,0 +1,3412 @@
+{
+  "n_test_alerts": 80,
+  "arms": [
+    {
+      "arm": "classical_tfidf_linearsvc_full",
+      "display_name": "LinearSVC (Full)",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.9,
+        "false_positive_rate": 0.0213,
+        "latency_median_ms": 1.21,
+        "latency_p95_ms": 1.33,
+        "alerts_per_min": 49011.05,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.95,
+            "macro_f1": 0.9444,
+            "weighted_f1": 0.9507,
+            "per_class": {
+              "true_positive": {
+                "precision": 0.9697,
+                "recall": 0.9697,
+                "f1": 0.9697,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 0.8421,
+                "recall": 1.0,
+                "f1": 0.9143,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 1.0,
+                "recall": 0.9032,
+                "f1": 0.9492,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                32,
+                1,
+                0
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                1,
+                2,
+                28
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.925,
+            "macro_f1": 0.8607,
+            "weighted_f1": 0.9252,
+            "per_class": {
+              "info": {
+                "precision": 0.9787,
+                "recall": 0.9787,
+                "f1": 0.9787,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.8,
+                "recall": 0.8889,
+                "f1": 0.8421,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.8947,
+                "recall": 0.85,
+                "f1": 0.8718,
+                "support": 20
+              },
+              "high": {
+                "precision": 0.75,
+                "recall": 0.75,
+                "f1": 0.75,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                46,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                17,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 0.9875,
+            "macro_f1": 0.9859,
+            "weighted_f1": 0.9874,
+            "per_class": {
+              "authentication": {
+                "precision": 0.9375,
+                "recall": 1.0,
+                "f1": 0.9677,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9474,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                15,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": 0.6734,
+        "peak_vram_mb": 0.0,
+        "peak_ram_mb": 223.3,
+        "peak_swap_mb": 0.0,
+        "disk_read_mb": 0.0
+      }
+    },
+    {
+      "arm": "classical_tfidf_linearsvc_no_rule_meta",
+      "display_name": "LinearSVC (No Meta)",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.8625,
+        "false_positive_rate": 0.0638,
+        "latency_median_ms": 1.16,
+        "latency_p95_ms": 1.3,
+        "alerts_per_min": 50721.67,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.9125,
+            "macro_f1": 0.9271,
+            "weighted_f1": 0.9125,
+            "per_class": {
+              "true_positive": {
+                "precision": 0.9062,
+                "recall": 0.8788,
+                "f1": 0.8923,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 0.875,
+                "recall": 0.9032,
+                "f1": 0.8889,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                29,
+                0,
+                4
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                3,
+                0,
+                28
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.8875,
+            "macro_f1": 0.8337,
+            "weighted_f1": 0.8892,
+            "per_class": {
+              "info": {
+                "precision": 0.9556,
+                "recall": 0.9149,
+                "f1": 0.9348,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.7273,
+                "recall": 0.8889,
+                "f1": 0.8,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.85,
+                "recall": 0.85,
+                "f1": 0.85,
+                "support": 20
+              },
+              "high": {
+                "precision": 0.75,
+                "recall": 0.75,
+                "f1": 0.75,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                43,
+                2,
+                2,
+                0
+              ],
+              [
+                1,
+                8,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                17,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 0.9875,
+            "macro_f1": 0.9859,
+            "weighted_f1": 0.9874,
+            "per_class": {
+              "authentication": {
+                "precision": 0.9375,
+                "recall": 1.0,
+                "f1": 0.9677,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9474,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                15,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": 0.6082,
+        "peak_vram_mb": 0.0,
+        "peak_ram_mb": 231.0,
+        "peak_swap_mb": 0.0,
+        "disk_read_mb": 0.0
+      }
+    },
+    {
+      "arm": "classical_tfidf_logreg_full",
+      "display_name": "LogReg (Full)",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.825,
+        "false_positive_rate": 0.0213,
+        "latency_median_ms": 1.3,
+        "latency_p95_ms": 1.47,
+        "alerts_per_min": 46062.12,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.9375,
+            "macro_f1": 0.9338,
+            "weighted_f1": 0.938,
+            "per_class": {
+              "true_positive": {
+                "precision": 0.9688,
+                "recall": 0.9394,
+                "f1": 0.9538,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 0.8421,
+                "recall": 1.0,
+                "f1": 0.9143,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 0.9655,
+                "recall": 0.9032,
+                "f1": 0.9333,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                31,
+                1,
+                1
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                1,
+                2,
+                28
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.8375,
+            "macro_f1": 0.7717,
+            "weighted_f1": 0.8515,
+            "per_class": {
+              "info": {
+                "precision": 1.0,
+                "recall": 0.8723,
+                "f1": 0.9318,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.4706,
+                "recall": 0.8889,
+                "f1": 0.6154,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.8333,
+                "recall": 0.75,
+                "f1": 0.7895,
+                "support": 20
+              },
+              "high": {
+                "precision": 0.75,
+                "recall": 0.75,
+                "f1": 0.75,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                41,
+                5,
+                1,
+                0
+              ],
+              [
+                0,
+                8,
+                1,
+                0
+              ],
+              [
+                0,
+                4,
+                15,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 0.9875,
+            "macro_f1": 0.9859,
+            "weighted_f1": 0.9874,
+            "per_class": {
+              "authentication": {
+                "precision": 0.9375,
+                "recall": 1.0,
+                "f1": 0.9677,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9474,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                15,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": 0.8777,
+        "peak_vram_mb": 0.0,
+        "peak_ram_mb": 223.3,
+        "peak_swap_mb": 0.0,
+        "disk_read_mb": 0.0
+      }
+    },
+    {
+      "arm": "classical_tfidf_logreg_no_rule_meta",
+      "display_name": "LogReg (No Meta)",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.8,
+        "false_positive_rate": 0.0851,
+        "latency_median_ms": 1.27,
+        "latency_p95_ms": 1.44,
+        "alerts_per_min": 47249.86,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.9,
+            "macro_f1": 0.9011,
+            "weighted_f1": 0.8989,
+            "per_class": {
+              "true_positive": {
+                "precision": 0.8857,
+                "recall": 0.9394,
+                "f1": 0.9118,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 0.8421,
+                "recall": 1.0,
+                "f1": 0.9143,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 0.9615,
+                "recall": 0.8065,
+                "f1": 0.8772,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                31,
+                1,
+                1
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                4,
+                2,
+                25
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.8125,
+            "macro_f1": 0.7547,
+            "weighted_f1": 0.8293,
+            "per_class": {
+              "info": {
+                "precision": 1.0,
+                "recall": 0.8298,
+                "f1": 0.907,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.4444,
+                "recall": 0.8889,
+                "f1": 0.5926,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.7895,
+                "recall": 0.75,
+                "f1": 0.7692,
+                "support": 20
+              },
+              "high": {
+                "precision": 0.75,
+                "recall": 0.75,
+                "f1": 0.75,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                39,
+                6,
+                2,
+                0
+              ],
+              [
+                0,
+                8,
+                1,
+                0
+              ],
+              [
+                0,
+                4,
+                15,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 0.9875,
+            "macro_f1": 0.9859,
+            "weighted_f1": 0.9874,
+            "per_class": {
+              "authentication": {
+                "precision": 0.9375,
+                "recall": 1.0,
+                "f1": 0.9677,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9474,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                15,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": 0.7706,
+        "peak_vram_mb": 0.0,
+        "peak_ram_mb": 231.0,
+        "peak_swap_mb": 0.0,
+        "disk_read_mb": 0.0
+      }
+    },
+    {
+      "arm": "classical_tfidf_rf_full",
+      "display_name": "RandomForest (Full)",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.8125,
+        "false_positive_rate": 0.0,
+        "latency_median_ms": 99.75,
+        "latency_p95_ms": 103.71,
+        "alerts_per_min": 623.03,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.925,
+            "macro_f1": 0.9317,
+            "weighted_f1": 0.9238,
+            "per_class": {
+              "true_positive": {
+                "precision": 1.0,
+                "recall": 0.8182,
+                "f1": 0.9,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 0.9412,
+                "recall": 1.0,
+                "f1": 0.9697,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 0.8611,
+                "recall": 1.0,
+                "f1": 0.9254,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                27,
+                1,
+                5
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                0,
+                0,
+                31
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.825,
+            "macro_f1": 0.7086,
+            "weighted_f1": 0.8199,
+            "per_class": {
+              "info": {
+                "precision": 0.898,
+                "recall": 0.9362,
+                "f1": 0.9167,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.5,
+                "recall": 0.4444,
+                "f1": 0.4706,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.7619,
+                "recall": 0.8,
+                "f1": 0.7805,
+                "support": 20
+              },
+              "high": {
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                44,
+                3,
+                0,
+                0
+              ],
+              [
+                1,
+                4,
+                4,
+                0
+              ],
+              [
+                3,
+                1,
+                16,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                2
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 0.9875,
+            "macro_f1": 0.9859,
+            "weighted_f1": 0.9874,
+            "per_class": {
+              "authentication": {
+                "precision": 0.9375,
+                "recall": 1.0,
+                "f1": 0.9677,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9474,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                15,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": 10.3734,
+        "peak_vram_mb": 0.0,
+        "peak_ram_mb": 231.0,
+        "peak_swap_mb": 0.0,
+        "disk_read_mb": 0.0
+      }
+    },
+    {
+      "arm": "classical_tfidf_rf_no_rule_meta",
+      "display_name": "RF (No Meta)",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.7625,
+        "false_positive_rate": 0.0,
+        "latency_median_ms": 100.99,
+        "latency_p95_ms": 104.55,
+        "alerts_per_min": 616.12,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.925,
+            "macro_f1": 0.9317,
+            "weighted_f1": 0.9238,
+            "per_class": {
+              "true_positive": {
+                "precision": 1.0,
+                "recall": 0.8182,
+                "f1": 0.9,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 0.9412,
+                "recall": 1.0,
+                "f1": 0.9697,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 0.8611,
+                "recall": 1.0,
+                "f1": 0.9254,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                27,
+                1,
+                5
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                0,
+                0,
+                31
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.775,
+            "macro_f1": 0.6795,
+            "weighted_f1": 0.7749,
+            "per_class": {
+              "info": {
+                "precision": 0.8889,
+                "recall": 0.8511,
+                "f1": 0.8696,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.5,
+                "recall": 0.4444,
+                "f1": 0.4706,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.64,
+                "recall": 0.8,
+                "f1": 0.7111,
+                "support": 20
+              },
+              "high": {
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6667,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                40,
+                3,
+                4,
+                0
+              ],
+              [
+                1,
+                4,
+                4,
+                0
+              ],
+              [
+                3,
+                1,
+                16,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                2
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 0.9875,
+            "macro_f1": 0.9859,
+            "weighted_f1": 0.9874,
+            "per_class": {
+              "authentication": {
+                "precision": 0.9375,
+                "recall": 1.0,
+                "f1": 0.9677,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 1.0,
+                "recall": 0.9,
+                "f1": 0.9474,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                15,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0,
+                9
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": 10.2682,
+        "peak_vram_mb": 0.0,
+        "peak_ram_mb": 232.3,
+        "peak_swap_mb": 0.0,
+        "disk_read_mb": 0.0
+      }
+    },
+    {
+      "arm": "qwen4_fewshot_nothink",
+      "display_name": "Qwen4 6-shot",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.8375,
+        "false_positive_rate": 0.0213,
+        "latency_median_ms": 1285.51,
+        "latency_p95_ms": 1616.0,
+        "alerts_per_min": 46.54,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.9625,
+            "macro_f1": 0.9687,
+            "weighted_f1": 0.9625,
+            "per_class": {
+              "true_positive": {
+                "precision": 0.9688,
+                "recall": 0.9394,
+                "f1": 0.9538,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 0.9375,
+                "recall": 0.9677,
+                "f1": 0.9524,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                31,
+                0,
+                2
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                1,
+                0,
+                30
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.875,
+            "macro_f1": 0.7928,
+            "weighted_f1": 0.8685,
+            "per_class": {
+              "info": {
+                "precision": 0.9583,
+                "recall": 0.9787,
+                "f1": 0.9684,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.6667,
+                "recall": 0.4444,
+                "f1": 0.5333,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.7619,
+                "recall": 0.8,
+                "f1": 0.7805,
+                "support": 20
+              },
+              "high": {
+                "precision": 0.8,
+                "recall": 1.0,
+                "f1": 0.8889,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                46,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                4,
+                4,
+                0
+              ],
+              [
+                1,
+                2,
+                16,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                4
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 0.9625,
+            "macro_f1": 0.9597,
+            "weighted_f1": 0.9629,
+            "per_class": {
+              "authentication": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 0.8,
+                "f1": 0.8889,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 0.7692,
+                "recall": 1.0,
+                "f1": 0.8696,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                12,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                10
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": null,
+        "peak_vram_mb": 20542.0,
+        "peak_vram_per_gpu_mb": [
+          10177.0,
+          10365.0
+        ],
+        "peak_ram_mb": 4231.6,
+        "peak_proc_rss_mb": 3737.3,
+        "peak_swap_mb": 594.0,
+        "disk_read_mb": 160.44,
+        "mean_gen_tok_s": 89.02,
+        "training_telemetry": null
+      }
+    },
+    {
+      "arm": "qwen4_qlora_nothink",
+      "display_name": "Qwen4 QLoRA",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.825,
+        "false_positive_rate": 0.0426,
+        "latency_median_ms": 1353.37,
+        "latency_p95_ms": 1753.88,
+        "alerts_per_min": 43.78,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.925,
+            "macro_f1": 0.9375,
+            "weighted_f1": 0.925,
+            "per_class": {
+              "true_positive": {
+                "precision": 0.9355,
+                "recall": 0.8788,
+                "f1": 0.9062,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 0.8788,
+                "recall": 0.9355,
+                "f1": 0.9062,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                29,
+                0,
+                4
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                2,
+                0,
+                29
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.825,
+            "macro_f1": 0.7074,
+            "weighted_f1": 0.8101,
+            "per_class": {
+              "info": {
+                "precision": 0.9184,
+                "recall": 0.9574,
+                "f1": 0.9375,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.5,
+                "recall": 0.2222,
+                "f1": 0.3077,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.6667,
+                "recall": 0.8,
+                "f1": 0.7273,
+                "support": 20
+              },
+              "high": {
+                "precision": 1.0,
+                "recall": 0.75,
+                "f1": 0.8571,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                45,
+                0,
+                2,
+                0
+              ],
+              [
+                2,
+                2,
+                5,
+                0
+              ],
+              [
+                2,
+                2,
+                16,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 1.0,
+            "macro_f1": 1.0,
+            "weighted_f1": 1.0,
+            "per_class": {
+              "authentication": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                15,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                23,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                10
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": null,
+        "peak_vram_mb": 20528.0,
+        "peak_vram_per_gpu_mb": [
+          10169.0,
+          10359.0
+        ],
+        "peak_ram_mb": 3251.1,
+        "peak_proc_rss_mb": 3.3,
+        "peak_swap_mb": 1177.8,
+        "disk_read_mb": 807.43,
+        "mean_gen_tok_s": 83.22,
+        "training_telemetry": null
+      }
+    },
+    {
+      "arm": "qwen4_zeroshot_nothink",
+      "display_name": "Qwen4 0-shot",
+      "metrics": {
+        "n_alerts": 80,
+        "schema_adherence_rate": 1.0,
+        "schema_valid_count": 80,
+        "joint_3field_exact_match": 0.7875,
+        "false_positive_rate": 0.0426,
+        "latency_median_ms": 1752.28,
+        "latency_p95_ms": 2087.56,
+        "alerts_per_min": 34.3,
+        "targets": {
+          "verdict": {
+            "accuracy": 0.925,
+            "macro_f1": 0.932,
+            "weighted_f1": 0.9247,
+            "per_class": {
+              "true_positive": {
+                "precision": 0.9375,
+                "recall": 0.9091,
+                "f1": 0.9231,
+                "support": 33
+              },
+              "false_positive": {
+                "precision": 0.9412,
+                "recall": 1.0,
+                "f1": 0.9697,
+                "support": 16
+              },
+              "benign_informational": {
+                "precision": 0.9032,
+                "recall": 0.9032,
+                "f1": 0.9032,
+                "support": 31
+              }
+            },
+            "confusion_matrix_labels": [
+              "true_positive",
+              "false_positive",
+              "benign_informational"
+            ],
+            "confusion_matrix": [
+              [
+                30,
+                0,
+                3
+              ],
+              [
+                0,
+                16,
+                0
+              ],
+              [
+                2,
+                1,
+                28
+              ]
+            ]
+          },
+          "severity": {
+            "accuracy": 0.85,
+            "macro_f1": 0.7329,
+            "weighted_f1": 0.8392,
+            "per_class": {
+              "info": {
+                "precision": 0.9375,
+                "recall": 0.9574,
+                "f1": 0.9474,
+                "support": 47
+              },
+              "low": {
+                "precision": 0.75,
+                "recall": 0.3333,
+                "f1": 0.4615,
+                "support": 9
+              },
+              "medium": {
+                "precision": 0.7083,
+                "recall": 0.85,
+                "f1": 0.7727,
+                "support": 20
+              },
+              "high": {
+                "precision": 0.75,
+                "recall": 0.75,
+                "f1": 0.75,
+                "support": 4
+              }
+            },
+            "confusion_matrix_labels": [
+              "info",
+              "low",
+              "medium",
+              "high"
+            ],
+            "confusion_matrix": [
+              [
+                45,
+                0,
+                2,
+                0
+              ],
+              [
+                1,
+                3,
+                4,
+                1
+              ],
+              [
+                2,
+                1,
+                17,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                3
+              ]
+            ]
+          },
+          "category": {
+            "accuracy": 0.925,
+            "macro_f1": 0.9119,
+            "weighted_f1": 0.9276,
+            "per_class": {
+              "authentication": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 15
+              },
+              "privilege_escalation": {
+                "precision": 1.0,
+                "recall": 0.75,
+                "f1": 0.8571,
+                "support": 8
+              },
+              "file_integrity": {
+                "precision": 1.0,
+                "recall": 0.8,
+                "f1": 0.8889,
+                "support": 15
+              },
+              "compliance_and_vuln": {
+                "precision": 1.0,
+                "recall": 0.9565,
+                "f1": 0.9778,
+                "support": 23
+              },
+              "host_anomaly": {
+                "precision": 0.9,
+                "recall": 1.0,
+                "f1": 0.9474,
+                "support": 9
+              },
+              "package_and_service": {
+                "precision": 0.6667,
+                "recall": 1.0,
+                "f1": 0.8,
+                "support": 10
+              }
+            },
+            "confusion_matrix_labels": [
+              "authentication",
+              "privilege_escalation",
+              "file_integrity",
+              "compliance_and_vuln",
+              "host_anomaly",
+              "package_and_service"
+            ],
+            "confusion_matrix": [
+              [
+                15,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                12,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                22,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                10
+              ]
+            ]
+          }
+        }
+      },
+      "hardware": {
+        "host": "workstation-2x3060",
+        "train_wall_s": null,
+        "peak_vram_mb": 20512.0,
+        "peak_vram_per_gpu_mb": [
+          10161.0,
+          10351.0
+        ],
+        "peak_ram_mb": 4210.7,
+        "peak_proc_rss_mb": 3339.1,
+        "peak_swap_mb": 643.5,
+        "disk_read_mb": 689.15,
+        "mean_gen_tok_s": 80.95,
+        "training_telemetry": null
+      }
+    }
+  ],
+  "error_analysis": {
+    "qwen4_fewshot_nothink": {
+      "classical_arm": "classical_tfidf_linearsvc_full",
+      "llm_arm": "qwen4_fewshot_nothink",
+      "counts": {
+        "llm_wins_verdict_and_severity": 6,
+        "classical_wins_verdict_and_severity": 8,
+        "both_wrong": 2
+      },
+      "llm_wins": [
+        {
+          "record_id": "ALRT-01d0c6693ccd",
+          "rule_id": "3333",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=3333 rule_level=7\nrule_desc=Postfix stopped.\ngroups=syslog,postfix,service_availability\nfull_log=Sep 04 22:58:57 host-dns-01 postfix/master[307]: terminating on signal 15",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "package_and_service"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "package_and_service",
+            "recommended_action": "Verify whether the Postfix stop was an authorized maintenance action or unexpected; check for crash logs and confirm service state.",
+            "rationale": "Postfix master process terminated via signal 15 (SIGTERM), indicating a service stop that could be maintenance or an unexpected failure requiring verification."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-9ddd7ba68aa3",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/runit/runsvdir/default/ssh event=added mode=realtime\nfull_log=File '/etc/runit/runsvdir/default/ss",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "package_and_service",
+            "recommended_action": "Verify whether the SSH service was intentionally installed or enabled via runit, and confirm it aligns with the approved service configuration baseline.",
+            "rationale": "New service symlink added to /etc/runit/runsvdir/default/ssh indicates a service enablement change that requires authorization verification."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-21fb6a728216",
+          "rule_id": "5760",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=5760 rule_level=5\nrule_desc=sshd: authentication failed.\ngroups=syslog,sshd,authentication_failed\ndata={\"dstuser\": \"root\", \"srcip\": \"198.51.100.48\", \"srcport\": \"33376\"}\nfull_log=Sep 04 18:24:06 host-dns-01 sshd-session[15723]: ",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "authentication"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "authentication",
+            "recommended_action": "Verify whether root SSH login is explicitly disabled, check for repeated attempts from the same source IP, and block or rate-limit the source if unauthorized.",
+            "rationale": "Failed root SSH login from 198.51.100.48 indicates targeted credential guessing against a privileged account (MITRE T1110.001), requiring immediate source verification."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-786a4dbc7502",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/dpkg/origins/debian.dpkg-new event=added mode=realtime\nfull_log=File '/etc/dpkg/origins/debian.dpk",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service",
+            "recommended_action": "No action required; this is a standard dpkg artifact. Optionally add *.dpkg-new to the syscheck ignore list to reduce noise.",
+            "rationale": "The .dpkg-new file is a routine temporary artifact created by Debian's package manager during upgrades and is not security-relevant."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-6e89e0749b50",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/udev/iocost.conf.dpkg-new event=added mode=realtime\nfull_log=File '/etc/udev/iocost.conf.dpkg-new'",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service",
+            "recommended_action": "No action required; this is a standard dpkg artifact. Optionally add *.dpkg-new to the syscheck ignore list to reduce noise.",
+            "rationale": "The .dpkg-new extension is a standard Debian package management temporary file created during package upgrades, not a security-relevant change."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-d4e392506896",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 13 Benchmark: Ensure pam_faillock module is enabled.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Locking out user IDs after n unsuccessful consecutive login att",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Enable pam_faillock by creating the required pam-auth-update profiles in /usr/share/pam-configs/ and re-run the SCA scan to verify compliance.",
+            "rationale": "CIS benchmark check failed for pam_faillock module, leaving the host without account lockout protection against brute-force password attacks."
+          },
+          "llm_schema_valid": true
+        }
+      ],
+      "classical_wins": [
+        {
+          "record_id": "ALRT-e9150f8e5160",
+          "rule_id": "5402",
+          "rule_level": 3,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=5402 rule_level=3\nrule_desc=Successful sudo to ROOT executed.\ngroups=syslog,sudo\ndata={\"command\": \"/usr/bin/apt autoremove\", \"dstuser\": \"root\", \"pwd\": \"/root\", \"srcuser\": \"root\", \"tty\": \"tty1\"}\nfull_log=Sep 04 23:23:54 host-dns",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "privilege_escalation"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "privilege_escalation"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "privilege_escalation",
+            "recommended_action": "No action required; routine administrative maintenance.",
+            "rationale": "Root-to-root sudo executing apt autoremove is standard package cleanup with no privilege escalation or credential exposure."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-cd8649660624",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure permissions on /etc/cron.hourly are configured.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Granting write access to this directory",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Apply the CIS remediation commands (chown root:root /etc/cron.hourly/ && chmod og-rwx /etc/cron.hourly/) and re-run the SCA scan to verify compliance.",
+            "rationale": "CIS benchmark check failed on /etc/cron.hourly permissions, indicating a genuine hardening gap where non-privileged users may have write access to a cron directory, enabling privilege escalation."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-31ae29917ffa",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/switch_root event=modified mode=realtime\nfull_log=File '/usr/sbin/switch_root' modified\n",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify whether the change corresponds to a known package update (e.g., dpkg log); if unaccounted for, treat as potential binary tampering and investigate.",
+            "rationale": "Modification of /usr/sbin/switch_root with inode change and hash mismatch indicates a binary replacement that could be legitimate (package update) or malicious (T1543.002), requiring verification."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-cd2d55298a4a",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure minimum password days is configured.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Users may have favorite passwords that they like t",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Set PASS_MIN_DAYS to a policy-compliant value in /etc/login.defs and apply the change to existing user accounts, then re-run the SCA scan.",
+            "rationale": "CIS benchmark check failed (Ensure minimum password days is configured.), indicating a genuine password policy hardening gap that weakens credential lifecycle controls."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-076dc031155c",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure nodev option set on /var/log/audit partition.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Since the /var/log/audit filesystem is no",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Add the nodev mount option to /etc/fstab for the /var/log/audit partition and remount to verify compliance.",
+            "rationale": "CIS benchmark check failed (Ensure nodev option set on /var/log/audit partition.), indicating a genuine hardening gap that could allow device file creation in a log directory."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-570d23380afa",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/getty event=modified mode=realtime\nfull_log=File '/usr/sbin/getty' modified\nMode: realti",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify the change corresponds to a known package update (e.g., util-linux via apt/dpkg logs); if unaccounted for, treat as potential binary replacement and investigate.",
+            "rationale": "Modification of /usr/sbin/getty (login/tty binary) with inode change is security-sensitive (MITRE T1543.003) and requires confirmation it stems from a legitimate package update."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-0c73e00bd01d",
+          "rule_id": "5503",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=5503 rule_level=5\nrule_desc=PAM: User login failed.\ngroups=pam,syslog,authentication_failed\ndata={\"dstuser\": \"root\", \"srcip\": \"198.51.100.48\", \"tty\": \"ssh\"}\nfull_log=Sep 04 18:23:59 host-dns-01 sshd-session[15723]: pam_unix(ssh",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "authentication",
+            "recommended_action": "Immediately verify whether the source IP is authorized, check for repeated root login attempts across hosts, and confirm root SSH login is disabled.",
+            "rationale": "PAM authentication failure targeting root via SSH from an external IP indicates a direct privileged-account brute-force attempt (MITRE T1110.001) requiring urgent investigation."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-849f53fdb30c",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure permissions on /etc/crontab are configured.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"This file contains information on what syst",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Apply the CIS remediation commands (chown root:root /etc/crontab && chmod og-rwx /etc/crontab) and re-run the SCA scan to verify compliance.",
+            "rationale": "CIS benchmark check failed on /etc/crontab permissions, indicating a genuine hardening gap where excessive permissions could allow unprivileged users to modify scheduled tasks for privilege escalation."
+          },
+          "llm_schema_valid": true
+        }
+      ],
+      "both_wrong": [
+        {
+          "record_id": "ALRT-81622370e100",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/blkzone event=modified mode=realtime\nfull_log=File '/usr/sbin/blkzone' modified\nMode: re",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify the change corresponds to a legitimate package update (e.g., util-linux) via dpkg logs; if unaccounted for, isolate the host and investigate for binary replacement.",
+            "rationale": "Modification of /usr/sbin/blkzone with inode change and hash mismatch indicates a binary replacement in a privileged system path, which could signal malicious tampering or an unverified update."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-60c7667581e1",
+          "rule_id": "5402",
+          "rule_level": 3,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=journald\nrule_id=5402 rule_level=3\nrule_desc=Successful sudo to ROOT executed.\ngroups=syslog,sudo\ndata={\"command\": \"/usr/bin/timedatectl set-timezone UTC\", \"dstuser\": \"root\", \"pwd\": \"/home/analyst\", \"srcuser\": \"ops_admin\", \"tty\": \"tty1\"}\nfull_",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "privilege_escalation"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "privilege_escalation"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "privilege_escalation",
+            "recommended_action": "Confirm the timezone change was part of an approved maintenance window; no further action required if authorized.",
+            "rationale": "Routine administrative command (timedatectl set-timezone UTC) executed via sudo by a known ops_admin account; no credential access or security-sensitive modification."
+          },
+          "llm_schema_valid": true
+        }
+      ]
+    },
+    "qwen4_qlora_nothink": {
+      "classical_arm": "classical_tfidf_linearsvc_full",
+      "llm_arm": "qwen4_qlora_nothink",
+      "counts": {
+        "llm_wins_verdict_and_severity": 4,
+        "classical_wins_verdict_and_severity": 10,
+        "both_wrong": 4
+      },
+      "llm_wins": [
+        {
+          "record_id": "ALRT-9ddd7ba68aa3",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/runit/runsvdir/default/ssh event=added mode=realtime\nfull_log=File '/etc/runit/runsvdir/default/ss",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify the new service symlink points to a legitimate run script, inspect its contents, and confirm the service was authorized before allowing it to start.",
+            "rationale": "FIM rule 554 flagged a new file added under /etc/runit/runsvdir/default/ssh, a service autostart directory where unauthorized additions could indicate persistence or service hijacking."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-786a4dbc7502",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/dpkg/origins/debian.dpkg-new event=added mode=realtime\nfull_log=File '/etc/dpkg/origins/debian.dpk",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity",
+            "recommended_action": "No action required; verify package integrity with dpkg --verify if concerned.",
+            "rationale": "FIM rule 554 fired on /etc/dpkg/origins/debian.dpkg-new, a standard transient artifact created during Debian package upgrades (dpkg temp file)."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-6e89e0749b50",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/udev/iocost.conf.dpkg-new event=added mode=realtime\nfull_log=File '/etc/udev/iocost.conf.dpkg-new'",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity",
+            "recommended_action": "No action required; verify the associated package completed successfully if desired.",
+            "rationale": "FIM rule 554 fired on a .dpkg-new temporary file created during a standard Debian package update, which is expected volatile system maintenance activity."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-d4e392506896",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 13 Benchmark: Ensure pam_faillock module is enabled.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Locking out user IDs after n unsuccessful consecutive login att",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Review the CIS remediation guidance and apply the pam_faillock configuration to close the hardening gap.",
+            "rationale": "CIS benchmark check failed (Ensure pam_faillock module is enabled.), indicating a genuine security hardening deficiency that increases exposure to brute-force attacks."
+          },
+          "llm_schema_valid": true
+        }
+      ],
+      "classical_wins": [
+        {
+          "record_id": "ALRT-e9150f8e5160",
+          "rule_id": "5402",
+          "rule_level": 3,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=5402 rule_level=3\nrule_desc=Successful sudo to ROOT executed.\ngroups=syslog,sudo\ndata={\"command\": \"/usr/bin/apt autoremove\", \"dstuser\": \"root\", \"pwd\": \"/root\", \"srcuser\": \"root\", \"tty\": \"tty1\"}\nfull_log=Sep 04 23:23:54 host-dns",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "privilege_escalation"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "privilege_escalation"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "privilege_escalation",
+            "recommended_action": "No action required; routine administrative maintenance command.",
+            "rationale": "Standard package maintenance command (apt autoremove) executed via sudo by root on local TTY, consistent with normal system administration."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-fa8572cfcf25",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/etc/wazuh-dashboard/opensearch_dashboards.keystore event=modified mode=scheduled\nfull_log=File '",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity",
+            "recommended_action": "Confirm the change corresponds to a planned Wazuh Dashboard maintenance or configuration update; no incident response required if verified.",
+            "rationale": "FIM rule 550 fired on /etc/wazuh-dashboard/opensearch_dashboards.keystore, a legitimate SIEM component file modified during scheduled maintenance (mode=scheduled)."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-ece512d98748",
+          "rule_id": "19009",
+          "rule_level": 3,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19009 rule_level=3\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure system warns when audit logs are low on space.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"In high security contexts, the risk of d",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Review the CIS remediation guidance and apply the hardening fix, then re-run the SCA scan to verify compliance.",
+            "rationale": "CIS benchmark check failed: 'Ensure system warns when audit logs are low on space.' Unremediated hardening gaps increase attack surface and weaken host security posture."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-32212f69cf52",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure kernel module loading unloading and modification is collected.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Monitoring the use of al",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Apply the CIS remediation by creating the appropriate audit rule in /etc/audit/rules.d/ and restart the audit daemon.",
+            "rationale": "CIS benchmark control failed (Ensure kernel module loading unloading and modification is collected.), indicating a genuine host hardening gap that increases attack surface if left unremediated."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-cd8649660624",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure permissions on /etc/cron.hourly are configured.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Granting write access to this directory",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Verify current permissions on /etc/cron.hourly, apply the CIS remediation (chown root:root, chmod og-rwx), and re-run the SCA scan to confirm compliance.",
+            "rationale": "CIS benchmark check failed for /etc/cron.hourly permissions; misconfigured cron directory permissions can allow unprivileged users to escalate privileges via scheduled task injection."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-31ae29917ffa",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/switch_root event=modified mode=realtime\nfull_log=File '/usr/sbin/switch_root' modified\n",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify the change against package manager logs (dpkg/rpm), confirm the binary matches the current repository version, and investigate if no corresponding package update was performed.",
+            "rationale": "FIM rule 550 detected modification of /usr/sbin/switch_root with changed inode, timestamps, and cryptographic hashes, indicating a genuine file integrity event on a security-relevant system binary."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-cd2d55298a4a",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure minimum password days is configured.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Users may have favorite passwords that they like t",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Review /etc/login.defs and apply the CIS remediation (set PASS_MIN_DAYS to a value greater than 0 per local policy), then re-run the SCA scan to verify compliance.",
+            "rationale": "CIS benchmark check failed (Ensure minimum password days is configured.), indicating a genuine host hardening gap that should be remediated."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-076dc031155c",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure nodev option set on /var/log/audit partition.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Since the /var/log/audit filesystem is no",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Review the CIS benchmark check result and apply the documented remediation if the system is in scope for compliance.",
+            "rationale": "CIS benchmark check failed: 'Ensure nodev option set on /var/log/audit partition.' This represents a genuine hardening gap that should be remediated to reduce attack surface."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-570d23380afa",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/getty event=modified mode=realtime\nfull_log=File '/usr/sbin/getty' modified\nMode: realti",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify the change was part of an authorized package update by checking dpkg/rpm logs, package manager history, and file hashes against known-good repositories.",
+            "rationale": "FIM rule 550 detected modification of /usr/sbin/getty, a security-critical authentication binary; unverified changes to such files could indicate privilege escalation or backdoor installation."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-849f53fdb30c",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure permissions on /etc/crontab are configured.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"This file contains information on what syst",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Verify current permissions on /etc/crontab, apply remediation (chown root:root /etc/crontab && chmod og-rwx /etc/crontab), and re-run the SCA scan to confirm compliance.",
+            "rationale": "CIS benchmark check for /etc/crontab permissions failed, indicating a hardening gap that could allow unprivileged users to modify scheduled tasks and escalate privileges."
+          },
+          "llm_schema_valid": true
+        }
+      ],
+      "both_wrong": [
+        {
+          "record_id": "ALRT-01d0c6693ccd",
+          "rule_id": "3333",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=3333 rule_level=7\nrule_desc=Postfix stopped.\ngroups=syslog,postfix,service_availability\nfull_log=Sep 04 22:58:57 host-dns-01 postfix/master[307]: terminating on signal 15",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "package_and_service"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service",
+            "recommended_action": "Verify the service stop was part of a planned maintenance window or package update; no incident response required if confirmed.",
+            "rationale": "Postfix master terminated cleanly on signal 15 (SIGTERM), consistent with a routine service restart or package upgrade rather than a crash or unauthorized intervention."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-21fb6a728216",
+          "rule_id": "5760",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=5760 rule_level=5\nrule_desc=sshd: authentication failed.\ngroups=syslog,sshd,authentication_failed\ndata={\"dstuser\": \"root\", \"srcip\": \"198.51.100.48\", \"srcport\": \"33376\"}\nfull_log=Sep 04 18:24:06 host-dns-01 sshd-session[15723]: ",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "authentication"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication",
+            "recommended_action": "Verify whether 198.51.100.48 is an authorized admin; if not, block the source IP, review auth logs for successful logins, and rotate credentials if compromise is suspected.",
+            "rationale": "SSH authentication failure for root from an external IP (198.51.100.48) indicates a potential unauthorized access attempt or brute-force probe against a privileged account."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-81622370e100",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/blkzone event=modified mode=realtime\nfull_log=File '/usr/sbin/blkzone' modified\nMode: re",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify the change against package manager logs (dpkg/rpm) to confirm it was a legitimate update; if unaccounted for, isolate the host and investigate for rootkit or unauthorized binary modification.",
+            "rationale": "FIM rule 550 detected modification of /usr/sbin/blkzone with changed inode, timestamps, and cryptographic hashes, indicating a security-relevant system binary was altered."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-60c7667581e1",
+          "rule_id": "5402",
+          "rule_level": 3,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=journald\nrule_id=5402 rule_level=3\nrule_desc=Successful sudo to ROOT executed.\ngroups=syslog,sudo\ndata={\"command\": \"/usr/bin/timedatectl set-timezone UTC\", \"dstuser\": \"root\", \"pwd\": \"/home/analyst\", \"srcuser\": \"ops_admin\", \"tty\": \"tty1\"}\nfull_",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "privilege_escalation"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "privilege_escalation"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "privilege_escalation",
+            "recommended_action": "No action required; routine administrative configuration change.",
+            "rationale": "Standard privileged system administration command (timedatectl set-timezone UTC) executed by a known admin account on a local TTY."
+          },
+          "llm_schema_valid": true
+        }
+      ]
+    },
+    "qwen4_zeroshot_nothink": {
+      "classical_arm": "classical_tfidf_linearsvc_full",
+      "llm_arm": "qwen4_zeroshot_nothink",
+      "counts": {
+        "llm_wins_verdict_and_severity": 4,
+        "classical_wins_verdict_and_severity": 9,
+        "both_wrong": 4
+      },
+      "llm_wins": [
+        {
+          "record_id": "ALRT-01d0c6693ccd",
+          "rule_id": "3333",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=3333 rule_level=7\nrule_desc=Postfix stopped.\ngroups=syslog,postfix,service_availability\nfull_log=Sep 04 22:58:57 host-dns-01 postfix/master[307]: terminating on signal 15",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "package_and_service"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "package_and_service",
+            "recommended_action": "Verify whether the Postfix shutdown was an authorized maintenance action or an unexpected service failure; check for change tickets and review system logs around the termination time.",
+            "rationale": "Postfix master process (PID 307) received signal 15 (SIGTERM) and terminated, indicating an unexpected mail service outage on a DNS host; rule level 7 flags this as a service availability concern requiring investigation."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-786a4dbc7502",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/dpkg/origins/debian.dpkg-new event=added mode=realtime\nfull_log=File '/etc/dpkg/origins/debian.dpk",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service",
+            "recommended_action": "No immediate action required. Confirm that a package update or dpkg operation was expected on host-dns-01 by reviewing recent package management logs.",
+            "rationale": "The file /etc/dpkg/origins/debian.dpkg-new is a standard dpkg temporary artifact created during package management operations on Debian-based systems, indicating a routine package update rather than a malicious change."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-6e89e0749b50",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/udev/iocost.conf.dpkg-new event=added mode=realtime\nfull_log=File '/etc/udev/iocost.conf.dpkg-new'",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service",
+            "recommended_action": "No immediate action required. Confirm the associated package update completed successfully and the .dpkg-new file was resolved (renamed or removed) by dpkg.",
+            "rationale": "The file /etc/udev/iocost.conf.dpkg-new is a standard dpkg artifact created during a package upgrade or installation on host-dns-01, indicating routine package management activity rather than a malicious change."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-d4e392506896",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 13 Benchmark: Ensure pam_faillock module is enabled.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Locking out user IDs after n unsuccessful consecutive login att",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Enable the pam_faillock module on host-dns-01 by creating the required PAM configuration profiles in /usr/share/pam-configs/ and running pam-auth-update to apply the changes.",
+            "rationale": "CIS Debian 13 Benchmark SCA check for pam_faillock module has failed, indicating the host lacks account lockout protection against brute-force password attacks, which is a high-impact PAM hardening deficiency."
+          },
+          "llm_schema_valid": true
+        }
+      ],
+      "classical_wins": [
+        {
+          "record_id": "ALRT-e9150f8e5160",
+          "rule_id": "5402",
+          "rule_level": 3,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=5402 rule_level=3\nrule_desc=Successful sudo to ROOT executed.\ngroups=syslog,sudo\ndata={\"command\": \"/usr/bin/apt autoremove\", \"dstuser\": \"root\", \"pwd\": \"/root\", \"srcuser\": \"root\", \"tty\": \"tty1\"}\nfull_log=Sep 04 23:23:54 host-dns",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "privilege_escalation"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "privilege_escalation"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service",
+            "recommended_action": "No immediate action required. Confirm that the scheduled maintenance window or automated cleanup task authorized the apt autoremove execution on host-dns-01.",
+            "rationale": "Root executed sudo to root running '/usr/bin/apt autoremove' from tty1, which is a routine package maintenance command. The srcuser and dstuser are both root, indicating a standard administrative cleanup operation rather than a privilege escalation or unauthorized access."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-ece512d98748",
+          "rule_id": "19009",
+          "rule_level": 3,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19009 rule_level=3\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure system warns when audit logs are low on space.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"In high security contexts, the risk of d",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Verify that auditd is installed and running on host-siem-01; if auditd is not applicable to this host, exclude this SCA check from the CIS scan policy to reduce noise.",
+            "rationale": "The check_result is 'not applicable', indicating the auditd service or its configuration is not present on this host, so the CIS benchmark check for audit log space warnings cannot be evaluated and is generating a false compliance finding."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-32212f69cf52",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure kernel module loading unloading and modification is collected.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Monitoring the use of al",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Create or update audit rules in /etc/audit/rules.d/ to monitor kernel module loading, unloading, and modification (e.g., init_module, delete_module, finit_module syscalls and /sbin/modprobe execution), then verify with auditctl -l.",
+            "rationale": "CIS Debian 12 Benchmark check 4.1.1.10 failed, indicating audit rules for kernel module manipulation are not configured, leaving a gap in detecting unauthorized kernel module changes that could be used for rootkits or privilege escalation."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-5d68a60466ec",
+          "rule_id": "2904",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=/var/log/dpkg.log\nrule_id=2904 rule_level=7\nrule_desc=Dpkg (Debian Package) half configured.\ngroups=syslog,dpkg,config_changed\ndata={\"dpkg_status\": \"status half-configured\", \"package\": \"libc6\", \"version\": \"2.41-12\"}\nfull_log=2026-09-04 22:58:34",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service"
+          },
+          "classical_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "package_and_service",
+            "recommended_action": "Investigate why libc6 is stuck in a half-configured state by running `dpkg --configure -a` and reviewing dpkg/apt logs for errors. Verify the libc6 package integrity and ensure the system is not in a broken dependency state that could impact stability or security.",
+            "rationale": "The alert fires on a half-configured state for libc6, a critical core C library package. A half-configured libc6 indicates an interrupted or failed package operation that could leave the system in an inconsistent or vulnerable state, warranting investigation rather than dismissal."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-cd8649660624",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure permissions on /etc/cron.hourly are configured.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Granting write access to this directory",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Verify current permissions on /etc/cron.hourly and remediate by running 'chown root:root /etc/cron.hourly/' and 'chmod og-rwx /etc/cron.hourly/' to align with CIS Debian 12 Benchmark requirements.",
+            "rationale": "CIS benchmark check for /etc/cron.hourly permissions failed, indicating the directory may have overly permissive ownership or access rights that could allow unprivileged users to gain elevated privileges via scheduled task manipulation."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-31ae29917ffa",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/switch_root event=modified mode=realtime\nfull_log=File '/usr/sbin/switch_root' modified\n",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify whether the modification to /usr/sbin/switch_root corresponds to an authorized package update or system maintenance; if unaccounted for, investigate for potential rootkit or binary tampering and compare against known-good package checksums.",
+            "rationale": "The binary /usr/sbin/switch_root was modified in realtime mode with changes to inode, mtime, and all hash values (md5, sha1, sha256), indicating a complete file replacement rather than a minor edit. This is a security-sensitive system binary used in initramfs/root filesystem transitions, and unauthorized modification could indicate an attacker implanting a trojanized binary."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-076dc031155c",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure nodev option set on /var/log/audit partition.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"Since the /var/log/audit filesystem is no",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Verify whether /var/log/audit has a dedicated partition; if so, add the nodev mount option in /etc/fstab and remount the partition. If no separate partition exists, confirm the audit logs are protected by the parent filesystem's mount options.",
+            "rationale": "CIS Debian 12 Benchmark check 19007 failed because the /var/log/audit partition lacks the nodev mount option, allowing potential creation of block/character special devices in the audit log directory, which is a hardening gap that could be exploited to mask or manipulate audit trails."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-570d23380afa",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/getty event=modified mode=realtime\nfull_log=File '/usr/sbin/getty' modified\nMode: realti",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "file_integrity",
+            "recommended_action": "Immediately investigate the modification of /usr/sbin/getty by comparing its checksum against the known-good package version (e.g., via package manager verification), review recent package updates and system changes, and check for signs of compromise such as unauthorized logins or backdoor activity.",
+            "rationale": "The binary /usr/sbin/getty\u2014a critical system executable responsible for terminal login prompts\u2014has been modified with both an inode change (131639\u2192147700) and mtime change, indicating the file was replaced rather than simply touched. Unauthorized modification of getty is a well-known persistence and credential-harvesting technique (e.g., getty backdoor) and warrants urgent investigation."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-849f53fdb30c",
+          "rule_id": "19007",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=sca\nrule_id=19007 rule_level=7\nrule_desc=Center for Internet Security Debian Linux 12 Benchmark v1.1.0: Ensure permissions on /etc/crontab are configured.\ngroups=sca\ndata={\"sca\": {\"check_rationale\": \"This file contains information on what syst",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "compliance_and_vuln"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "compliance_and_vuln",
+            "recommended_action": "Verify current permissions on /etc/crontab and remediate by running 'chown root:root /etc/crontab && chmod og-rwx /etc/crontab' to restore correct ownership and restrict access.",
+            "rationale": "CIS benchmark check 19007 failed on host-siem-01, indicating /etc/crontab permissions are misconfigured, which could allow unprivileged users to gain write access for privilege escalation or read access to scheduled job details."
+          },
+          "llm_schema_valid": true
+        }
+      ],
+      "both_wrong": [
+        {
+          "record_id": "ALRT-9ddd7ba68aa3",
+          "rule_id": "554",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=554 rule_level=5\nrule_desc=File added to the system.\ngroups=ossec,syscheck,syscheck_entry_added,syscheck_file\nsyscheck_path=/etc/runit/runsvdir/default/ssh event=added mode=realtime\nfull_log=File '/etc/runit/runsvdir/default/ss",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "false_positive",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "package_and_service",
+            "recommended_action": "Verify that the SSH service under runit is the expected, authorized service by confirming the host's service manager configuration and reviewing the symlink target. No incident response required if this aligns with the host's provisioning baseline.",
+            "rationale": "The alert fires on the addition of /etc/runit/runsvdir/default/ssh, which is the standard runit service directory entry for enabling the SSH daemon. This is expected behavior when SSH is configured or re-enabled on a runit-managed system and does not indicate malicious activity."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-21fb6a728216",
+          "rule_id": "5760",
+          "rule_level": 5,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=journald\nrule_id=5760 rule_level=5\nrule_desc=sshd: authentication failed.\ngroups=syslog,sshd,authentication_failed\ndata={\"dstuser\": \"root\", \"srcip\": \"198.51.100.48\", \"srcport\": \"33376\"}\nfull_log=Sep 04 18:24:06 host-dns-01 sshd-session[15723]: ",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "authentication"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "authentication",
+            "recommended_action": "Verify whether 198.51.100.48 is a known/authorized admin IP; if not, block the source at the firewall and confirm that root SSH login is disabled (PermitRootLogin no). Review recent auth logs for repeated failures from this IP to rule out brute-force activity.",
+            "rationale": "A failed SSH password attempt targeting the root account from external IP 198.51.100.48 is a classic unauthorized access probe; root SSH login attempts should never succeed and warrant investigation even as a single event."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-81622370e100",
+          "rule_id": "550",
+          "rule_level": 7,
+          "alert_text_preview": "agent=host-dns-01 (id=001)\nlocation=syscheck\nrule_id=550 rule_level=7\nrule_desc=Integrity checksum changed.\ngroups=ossec,syscheck,syscheck_entry_modified,syscheck_file\nsyscheck_path=/usr/sbin/blkzone event=modified mode=realtime\nfull_log=File '/usr/sbin/blkzone' modified\nMode: re",
+          "ground_truth": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "file_integrity"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "low",
+            "category": "file_integrity"
+          },
+          "llm_pred": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "file_integrity",
+            "recommended_action": "Verify whether /usr/sbin/blkzone was updated via a legitimate package manager update (e.g., util-linux); if no corresponding package update is found, investigate for potential binary tampering or replacement.",
+            "rationale": "The system binary /usr/sbin/blkzone was modified in realtime mode with changes to inode, mtime, and all checksums (md5, sha1, sha256), indicating a binary replacement rather than a simple attribute change. While this could be a routine package update, unauthorized modification of system binaries is a significant integrity concern requiring verification."
+          },
+          "llm_schema_valid": true
+        },
+        {
+          "record_id": "ALRT-60c7667581e1",
+          "rule_id": "5402",
+          "rule_level": 3,
+          "alert_text_preview": "agent=host-siem-01 (id=000)\nlocation=journald\nrule_id=5402 rule_level=3\nrule_desc=Successful sudo to ROOT executed.\ngroups=syslog,sudo\ndata={\"command\": \"/usr/bin/timedatectl set-timezone UTC\", \"dstuser\": \"root\", \"pwd\": \"/home/analyst\", \"srcuser\": \"ops_admin\", \"tty\": \"tty1\"}\nfull_",
+          "ground_truth": {
+            "verdict": "true_positive",
+            "severity": "medium",
+            "category": "privilege_escalation"
+          },
+          "classical_pred": {
+            "verdict": "true_positive",
+            "severity": "high",
+            "category": "privilege_escalation"
+          },
+          "llm_pred": {
+            "verdict": "benign_informational",
+            "severity": "info",
+            "category": "privilege_escalation",
+            "recommended_action": "Verify that ops_admin is an authorized administrator and that the timezone change to UTC was part of a planned configuration change. No incident response required if confirmed.",
+            "rationale": "A known admin user (ops_admin) executed a routine system administration command (timedatectl set-timezone UTC) via sudo to root from a local TTY, which is standard operational activity. Rule 5402 fires on all successful root sudo events, but the command itself is non-sensitive and expected in a maintenance context."
+          },
+          "llm_schema_valid": true
+        }
+      ]
+    }
+  }
+}
