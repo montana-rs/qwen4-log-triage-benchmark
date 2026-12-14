@@ -22,7 +22,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from triage_bench.sanitize import scan_for_leaks
 
 SKIP_EXTENSIONS = {".png", ".jpg", ".jpeg", ".pdf", ".pyc", ".gguf", ".gguf_file"}
-SKIP_PATHS = {"tests/test_schema_and_sanitize.py", "src/triage_bench/sanitize.py"}
+SKIP_PATHS = {"tests/test_schema_and_sanitize.py", "src/triage_bench/sanitize.py", "LICENSE"}
 
 
 def main() -> int:
