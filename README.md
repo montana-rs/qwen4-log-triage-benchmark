@@ -181,3 +181,7 @@ python3.11 -m venv .venv
 - `splits/split_manifest.json`: locked split distributions and SHA-256 hashes
 - `data/public_sample_alerts.jsonl`: 12 audited, sanitized train-only sample alerts
 - `results/` & `charts/`: saved prediction scorecards, Markdown summary table, and figures
+
+## Companion FinOps Study
+
+The measured `2x RTX 3060 12GB` throughput (`1,289.2 ms` mean latency, `2,016` cold-start 6-shot prompt / `90.4` mean completion tokens) and the recommended `TF-IDF + LinearSVC` -> `Qwen4-35B-A3B` Tier-1 cascade pattern are modeled end-to-end in [`local-vs-cloud-tco-simulator`](https://github.com/montana-rs/local-vs-cloud-tco-simulator) ([interactive calculator](https://montana-rs.github.io/local-vs-cloud-tco-simulator/)), covering CapEx amortization, idle-power tax, 80% queue saturation, symmetric Tier-1 hosting/ops accounting, and a 5,000-trial Monte Carlo sensitivity audit against prompt-cached and batch-discounted cloud APIs.
